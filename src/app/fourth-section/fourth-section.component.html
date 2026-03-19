@@ -1,0 +1,79 @@
+<div class="container-fluid" id="seccion4">
+    <h2 class="text-center mb-4">Solicitud de contacto </h2>
+    <p class="lead">
+        Bienvenido al portal de registro de la Clínica Piedra Azul.
+        Complete el siguiente formulario para agendar su cita médica y ser atendido por nuestros especialistas en
+        medicina alternativas.
+    </p>
+
+    <form id="formularioContacto" onsubmit="return validarFormulario()">
+        <div class="row g-3">
+            <!-- Tipo de Identificación -->
+            <div class=" col-sm-12 col-md-6">
+                <label for="identificacion" class="form-label">Tipo de Identificación:</label>
+                <select id="identificacion" name="tipo-identificacion" class="form-select">
+                    <option value="" disabled selected>Seleccione un tipo de identificación</option>
+                    <option value="cc">Cédula de Ciudadanía</option>
+                    <option value="ti">Tarjeta de Identidad</option>
+                    <option value="ce">Cédula de Extranjería</option>
+                    <option value="pas">Pasaporte</option>
+                </select>
+                <label class="text-danger form-text" id="errorTipoIdentificacion"></label><br>
+            </div>
+
+            <div class="col-sm-12 col-md-6">
+                <label for="numero-identificacion" class="form-label">Número de Identificación:</label>
+                <input type="text" id="numero-identificacion" name="numero-identificacion" class="form-control"
+                    placeholder="Número de identificación">
+                <label class="text-danger form-text" id="errorNumeroIdentificacion"></label><br>
+            </div>
+
+            <div class="col-sm-12 col-md-6">
+                <label for="nombres" class="form-label">Nombres:</label>
+                <input type="text" id="nombres" name="nombres" class="form-control"
+                    placeholder="Nombres del usuario">
+                <label class="text-danger form-text" id="errorNombres"></label><br>
+            </div>
+
+            <div class="col-sm-12 col-md-6">
+                <label for="apellidos" class="form-label">Apellidos:</label>
+                <input type="text" id="apellidos" name="apellidos" class="form-control"
+                    placeholder="Apellidos del usuario">
+                <label class="text-danger form-text" id="errorApellidos"></label><br>
+            </div>
+
+            <div class="col-sm-12 col-md-6">
+                <label for="correo-electronico" class="form-label">Correo Electrónico:</label>
+                <input type="email" id="correo-electronico" name="correo-electronico" class="form-control"
+                    placeholder="correo@ejemplo.com">
+                <label class="text-danger form-text" id="errorCorreo"></label><br>
+            </div>
+
+            <fieldset class="col-sm-12 col-md-6 mb-2">
+                <legend class="form-label">Género:</legend>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" id="femenino" name="genero" value="femenino">
+                    <label class="form-check-label" for="femenino">Femenino</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" id="masculino" name="genero" value="masculino">
+                    <label class="form-check-label" for="masculino">Masculino</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" id="otro" name="genero" value="otro">
+                    <label class="form-check-label" for="otro">Otro</label>
+                </div>
+                <label class="text-danger form-text" id="errorGenero"></label><br>
+            </fieldset>
+
+            <div class="col-sm-12 col-md-6 mb-2">
+                <label for="fecha-nacimiento" class="form-label">Fecha de Nacimiento:</label>
+                <input type="date" id="fecha-nacimiento" name="fecha-nacimiento" class="form-control">
+            </div>
+
+            <div class="d-flex justify-content-center">
+                <button type="submit" id="btnRegistrar" class="btn btn-primary">Registrar</button>
+            </div>
+        </div>
+    </form>
+</div>

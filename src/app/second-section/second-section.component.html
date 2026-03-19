@@ -1,0 +1,119 @@
+<div class="container-fluid" id="seccion2">
+    <div class="row">
+        <!-- Barra lateral (Especialidades) -->
+        <aside class="col-12 col-sm-2 col-md-4">
+            <h2 id="esp" class="text-center pb-3">Especialidades</h2>
+            <ul class="list-group">
+                <li class="list-group-item"><a href="#esp" (click)="mostrarDescripcion('neural')">Terapia Neural</a>
+                </li>
+                <li class="list-group-item"><a href="#esp" (click)="mostrarDescripcion('quiro')">Quiropraxia</a>
+                </li>
+                <li class="list-group-item"><a href="#esp" (click)="mostrarDescripcion('fisio')">Fisioterapia</a>
+                </li>
+                <li class="list-group-item"><a href="#esp" (click)="mostrarDescripcion('nutricion')">Nutrición y
+                        Dietética Terapéutica</a></li>
+                <li class="list-group-item"><a href="#esp" (click)="mostrarDescripcion('otras')">Otras
+                        Especialidades</a></li>
+            </ul>
+
+            <!-- Aquí aparece la descripción -->
+            <div id="descripcion-especialidad" class="mt-3 p-3 border rounded bg-primary text-white" style="display:none;">
+                <p id="texto-descripcion" class="mb-0"></p>
+            </div>
+        </aside>
+
+        <!-- Sección de Medicos -->
+        <main class="col-12 col-sm-10 col-md-8">
+
+            <h2 class="text-center pb-3">Medicos Disponibles</h2>
+            <div class="row g-3">
+                <!-- Medico 1 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card">
+                        <img src="assets\imagenesUsadas\medico.png" class="card-img-top pt-4"
+                            style="height: 180px; object-fit: contain;" alt="Medico 1">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dr. Carlos Ramírez</h5>
+                            <p class="card-text">15 años de experiencia en Medicina Interna.<br>
+                                Especialista en diagnóstico y manejo de enfermedades crónicas.<br>
+                                <button class="btn btn-success">Agendar Cita</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medico 2 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card">
+                        <img src="assets\imagenesUsadas\medica.png" class="card-img-top pt-4"
+                            style="height: 180px; object-fit: contain;" alt="Producto 2">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dra. Laura Martínez</h5>
+                            <p class="card-text">Especialista en Pediatría con 10 años de trayectoria.<br>
+                                Enfocada en el desarrollo integral y prevención infantil.<br></p>
+                            <button class="btn btn-success">Agendar Cita</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medico 3 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card">
+                        <img src="assets\imagenesUsadas\medico.png" class="card-img-top pt-4"
+                            style="height: 180px; object-fit: contain;" alt="Producto 3">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dr. Andrés Gómez</h5>
+                            <p class="card-text">Cardiólogo experimentado en salud cardiovascular.<br>
+                                Experto en control de hipertensión.</p>
+                            <button class="btn btn-success">Agendar Cita</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medico 4 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card">
+                        <img src="assets\imagenesUsadas\medica.png" class="card-img-top pt-4"
+                            style="height: 180px; object-fit: contain;" alt="Producto 4">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dra. Mariana Torres</h5>
+                            <p class="card-text">Dermatóloga especializada en enfermedades de la piel.<br>
+                                Tratamientos clínicos y estéticos personalizados.<br></p>
+                            <button class="btn btn-success">Agendar Cita</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medico 5 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card">
+                        <img src="assets\imagenesUsadas\medico.png" class="card-img-top pt-4"
+                            style="height: 180px; object-fit: contain;" alt="Producto 5">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dr. Felipe Herrera</h5>
+                            <p class="card-text">Ortopedista con 12 años de experiencia clínica.<br>
+                                Manejo integral de lesiones deportivas y articulares.<br></p>
+                            <button class="btn btn-success">Agendar Cita</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medico 6 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card">
+                        <img src="assets\imagenesUsadas\medica.png" class="card-img-top pt-4"
+                            style="height: 180px; object-fit: contain;" alt="Producto 6">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dra. Natalia Rojas</h5>
+                            <p class="card-text">Especialista en Ginecología y Salud Reproductiva.<br>
+                                Acompañamiento integral en cada etapa de la mujer.<br></p>
+                            <button class="btn btn-success">Agendar Cita</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </main>
+
+    </div>
+</div>
